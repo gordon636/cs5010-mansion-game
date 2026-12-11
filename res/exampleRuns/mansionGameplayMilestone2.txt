@@ -1,0 +1,145 @@
+Create one or more character(s).
+Type 'add' to start creating a character.
+When you are finished, type 'start' to begin the game!
+add
+Choose a character type (cpu of player):
+cpu
+Choose a name for the character:
+comp1
+How many items can the character hold?
+3
+What space will the character start in?
+kitchen
+COMPUTER character, comp1, added to the game!
+Type 'add' to add another character
+add
+Choose a character type (cpu of player):
+player
+Choose a name for the character:
+player1
+How many items can the character hold?
+2
+What space will the character start in?
+armory
+PLAYER character, player1, added to the game!
+Type 'add' to add another character
+start
+comp1 grabbed Crepe Pan from Kitchen
+player1, it is your turn!
+You are currently in: Armory:
+has 3 neighbors: Billiard Room, Dining Hall, Drawing Room
+has 1 item: Revolver
+has 1 protagonist character: player1
+describe
+Which character would you like to describe?
+player1
+player1 is in Armory holding 0 item(s)
+player1, it is your turn!
+You are currently in: Armory:
+has 3 neighbors: Billiard Room, Dining Hall, Drawing Room
+has 1 item: Revolver
+has 1 protagonist character: player1
+display
+Which space would you like to display?
+armory
+Armory:
+has 3 neighbors: Billiard Room, Dining Hall, Drawing Room
+has 1 item: Revolver
+has 1 protagonist character: player1
+player1, it is your turn!
+You are currently in: Armory:
+has 3 neighbors: Billiard Room, Dining Hall, Drawing Room
+has 1 item: Revolver
+has 1 protagonist character: player1
+grab
+Which item will you grab?
+revolver
+Added revolver to inventory!
+comp1 grabbed Sharp Knife from Kitchen
+player1, it is your turn!
+You are currently in: Armory:
+has 3 neighbors: Billiard Room, Dining Hall, Drawing Room
+has no items
+has 1 protagonist character: player1
+look
+From Armory there are 3 neighbors.
+Billiard Room:
+has 1 item: Billiard Cue
+has no protagonist characters
+Dining Hall:
+has no items
+has no protagonist characters
+Target character, Doctor Lucky, is in the space!
+Drawing Room:
+has 1 item: Letter Opener
+has no protagonist characters
+
+comp1 moved from Kitchen to Dining Hall
+player1, it is your turn!
+You are currently in: Armory:
+has 3 neighbors: Billiard Room, Dining Hall, Drawing Room
+has no items
+has 1 protagonist character: player1
+save
+The world image was saved successfully!
+player1, it is your turn!
+You are currently in: Armory:
+has 3 neighbors: Billiard Room, Dining Hall, Drawing Room
+has no items
+has 1 protagonist character: player1
+look
+From Armory there are 3 neighbors.
+Billiard Room:
+has 1 item: Billiard Cue
+has no protagonist characters
+Dining Hall:
+has no items
+has 1 protagonist character: comp1
+Drawing Room:
+has 1 item: Letter Opener
+has no protagonist characters
+
+comp1 moved from Dining Hall to Armory
+player1, it is your turn!
+You are currently in: Armory:
+has 3 neighbors: Billiard Room, Dining Hall, Drawing Room
+has no items
+has 2 protagonist characters: player1, comp1
+move
+Which space will you move to?
+dining hall
+Moved to dining hall!
+comp1 moved from Armory to Billiard Room
+player1, it is your turn!
+You are currently in: Dining Hall:
+has 8 neighbors: Armory, Billiard Room, Drawing Room, Kitchen, Parlor, Tennessee Room, Trophy Room, Wine Cellar
+has no items
+has 1 protagonist character: player1
+look
+From Dining Hall there are 8 neighbors.
+Armory:
+has no items
+has no protagonist characters
+Billiard Room:
+has 1 item: Billiard Cue
+has 1 protagonist character: comp1
+Drawing Room:
+has 1 item: Letter Opener
+has no protagonist characters
+Kitchen:
+has no items
+has no protagonist characters
+Parlor:
+has no items
+has no protagonist characters
+Tennessee Room:
+has no items
+has no protagonist characters
+Trophy Room:
+has 2 items: Duck Decoy, Monkey Hand
+has no protagonist characters
+Wine Cellar:
+has 2 items: Rat Poison, Piece of Rope
+has no protagonist characters
+
+Game is over!

@@ -1,0 +1,88 @@
+55 50 St. Lawrence University
+100 Albino Squirrel
+Abe the acorn
+62
+1 23 2 26 Abbott-Young Memorial Temple
+0 44 2 48 Gaines College
+1 39 3 43 Arts Annex
+3 22 7 24 Atwood Hall
+3 25 5 33 Vilas Hall
+6 18 8 21 Hearing Cole Hall
+4 34 7 40 Griffiths Art Center
+3 46 9 48 Hulett Hall
+8 34 9 35 Brush Art Gallery
+8 22 11 24 Richardson Hall
+10 46 12 48 Pub 56
+9 14 18 20 Owen D. Young Library
+12 22 15 25 Gunnnison Memorial Chapel
+11 28 15 31 Kirk Douglas Hall
+10 32 14 36 Noble Center
+13 46 19 48 Jenecks Hall
+16 21 18 25 Carnegie Hall
+16 26 22 35 Dean-Eaton Hall
+17 36 23 41 Whitman Hall
+19 19 21 22 Hepburn Hall
+20 44 36 50 B Lot
+22 17 26 22 Sykes Resident Hall
+23 23 28 28 Dana Dining Center
+23 33 25 35 Kinsley Heating Plant
+24 13 26 16 Global and Gender Studies
+26 5 29 8 Priest College
+26 9 29 12 Reiff College
+27 20 28 21 Memorial Hall
+26 29 32 35 Sullivan Student Center
+24 36 33 41 Rebert Hall
+30 8 31 9 Campus Kitchens
+29 14 31 16 Brewer Bookstore
+29 20 32 21 Piskor Hall
+33 1 37 3 Appleton Arena
+32 4 37 7 North Country Field
+32 8 36 15 Leckonby Stadium
+33 20 34 21 Payson Hall
+33 30 35 32 Fox Hall
+34 39 37 43 Lee Hall
+39 0 41 1 Softball Fields
+38 2 39 7 Sammis Tennis Courts
+37 8 38 11 Stafford Fitness Center
+37 13 41 18 Augsburg Physical Education Center
+34 22 37 25 Johnson Hall of Science
+38 21 39 25 Bewkes Hall
+36 30 41 32 Brown Hall
+37 33 39 34 Java
+38 35 40 43 Eben Holden Dining Center
+37 44 45 49 Steiner Senior Townhouses
+42 0 44 2 Fay Baseball Field
+39 8 43 12 Newell Field House
+43 13 43 13 Saddlemire Ski Suite
+42 14 43 19 Leithead Field House
+42 20 43 21 Robie Squash Courts
+40 25 41 29 Valentine Hall
+44 3 49 8 McAllaster Soccer Stadium
+44 9 48 19 Practice Football Fields
+43 22 47 27 J Lot
+42 28 48 35 Intramural Fields
+44 36 47 43 C Lot
+50 0 55 8 Practice Soccer Fields
+49 9 55 19 Practice Fields
+20
+11 5 Library Book
+22 7 Plate
+35 50 Javelin
+35 10 Football
+21 25 Mattress
+19 2 Pen
+43 15 Flower Pot
+43 3 Beaker
+55 8 Soccer Ball
+44 7 Textbook
+45 8 Geode
+31 1 Sweatshirt
+6 8 Violin
+53 12 Ski Pole
+57 75 Car
+53 15 Squash Racket
+40 16 Tennis Racket
+33 13 Hockey Stick
+41 20 Dumbell
+28 25 Printer
+

@@ -1,0 +1,40 @@
+Create one or more character(s).
+Type 'add' to start creating a character.
+Type 'display' to view any space in the world.
+When you are finished, type 'start' to begin the game!
+add
+Choose a character type (cpu of player):
+player
+Choose a name for the character:
+player1
+How many items can the character hold?
+3
+What space will the character start in?
+billiard room
+PLAYER character, player1, added to the game!
+Type 'add' to add another character
+start
+player1, it is your turn!
+You are currently in: Billiard Room:
+has 2 neighbors: Dining Hall, Trophy Room
+has 1 item: Billiard Cue
+has 1 protagonist character: player1
+The target character is in: Armory
+grab
+Which item will you grab?
+billiard cue
+Added billiard cue to inventory!
+player1, it is your turn!
+You are currently in: Billiard Room:
+has 3 neighbors: Armory, Dining Hall, Trophy Room
+has no items
+has 1 protagonist character: player1
+Target character, Doctor Lucky, is in the space!
+Target pet, Fortune the cat, is in the space!
+The target character is in: Billiard Room
+attack
+Which weapon will you attack with?  Options: [Billiard Cue]
+billiard cue
+You successfully attacked the target character with billiard cue!
+Game is over!
+player1 won the game!

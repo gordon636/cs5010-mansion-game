@@ -1,0 +1,124 @@
+Abbott-Young Memorial Temple has 2 neighbors: Atwood Hall, Vilas Hall and no items
+Target character moving from the Abbott-Young Memorial Temple to the Gaines College
+Gaines College has 2 neighbors: Arts Annex, Hulett Hall and no items
+Target character moving from the Gaines College to the Arts Annex
+Arts Annex has 2 neighbors: Gaines College, Griffiths Art Center and no items
+Target character moving from the Arts Annex to the Atwood Hall
+Atwood Hall has 4 neighbors: Abbott-Young Memorial Temple, Vilas Hall, Hearing Cole Hall, Richardson Hall and no items
+Target character moving from the Atwood Hall to the Vilas Hall
+Vilas Hall has 3 neighbors: Abbott-Young Memorial Temple, Atwood Hall, Griffiths Art Center and no items
+Target character moving from the Vilas Hall to the Hearing Cole Hall
+Hearing Cole Hall has 3 neighbors: Atwood Hall, Richardson Hall, Owen D. Young Library and no items
+Target character moving from the Hearing Cole Hall to the Griffiths Art Center
+Griffiths Art Center has 3 neighbors: Arts Annex, Vilas Hall, Brush Art Gallery and one item: Violin
+Target character moving from the Griffiths Art Center to the Hulett Hall
+Hulett Hall has 2 neighbors: Gaines College, Pub 56 and no items
+Target character moving from the Hulett Hall to the Brush Art Gallery
+Brush Art Gallery has 2 neighbors: Griffiths Art Center, Noble Center and no items
+Target character moving from the Brush Art Gallery to the Richardson Hall
+Richardson Hall has 3 neighbors: Atwood Hall, Hearing Cole Hall, Gunnnison Memorial Chapel and no items
+Target character moving from the Richardson Hall to the Pub 56
+Pub 56 has 2 neighbors: Hulett Hall, Jenecks Hall and no items
+Target character moving from the Pub 56 to the Owen D. Young Library
+Owen D. Young Library has 3 neighbors: Hearing Cole Hall, Carnegie Hall, Hepburn Hall and one item: Library Book
+Target character moving from the Owen D. Young Library to the Gunnnison Memorial Chapel
+Gunnnison Memorial Chapel has 2 neighbors: Richardson Hall, Carnegie Hall and no items
+Target character moving from the Gunnnison Memorial Chapel to the Kirk Douglas Hall
+Kirk Douglas Hall has 2 neighbors: Noble Center, Dean-Eaton Hall and no items
+Target character moving from the Kirk Douglas Hall to the Noble Center
+Noble Center has 2 neighbors: Brush Art Gallery, Kirk Douglas Hall and no items
+Target character moving from the Noble Center to the Jenecks Hall
+Jenecks Hall has 2 neighbors: Pub 56, B Lot and no items
+Target character moving from the Jenecks Hall to the Carnegie Hall
+Carnegie Hall has 4 neighbors: Owen D. Young Library, Gunnnison Memorial Chapel, Dean-Eaton Hall, Hepburn Hall and no items
+Target character moving from the Carnegie Hall to the Dean-Eaton Hall
+Dean-Eaton Hall has 5 neighbors: Kirk Douglas Hall, Carnegie Hall, Whitman Hall, Dana Dining Center, Kinsley Heating Plant and no items
+Target character moving from the Dean-Eaton Hall to the Whitman Hall
+Whitman Hall has 3 neighbors: Dean-Eaton Hall, Kinsley Heating Plant, Rebert Hall and no items
+Target character moving from the Whitman Hall to the Hepburn Hall
+Hepburn Hall has 3 neighbors: Owen D. Young Library, Carnegie Hall, Sykes Resident Hall and one item: Pen
+Target character moving from the Hepburn Hall to the B Lot
+B Lot has 3 neighbors: Jenecks Hall, Lee Hall, Steiner Senior Townhouses and no items
+Target character moving from the B Lot to the Sykes Resident Hall
+Sykes Resident Hall has 4 neighbors: Hepburn Hall, Dana Dining Center, Global and Gender Studies, Memorial Hall and one item: Mattress
+Target character moving from the Sykes Resident Hall to the Dana Dining Center
+Dana Dining Center has 3 neighbors: Dean-Eaton Hall, Sykes Resident Hall, Sullivan Student Center and one item: Plate
+Target character moving from the Dana Dining Center to the Kinsley Heating Plant
+Kinsley Heating Plant has 4 neighbors: Dean-Eaton Hall, Whitman Hall, Sullivan Student Center, Rebert Hall and no items
+Target character moving from the Kinsley Heating Plant to the Global and Gender Studies
+Global and Gender Studies has 2 neighbors: Sykes Resident Hall, Reiff College and no items
+Target character moving from the Global and Gender Studies to the Priest College
+Priest College has 2 neighbors: Reiff College, Campus Kitchens and no items
+Target character moving from the Priest College to the Reiff College
+Reiff College has 3 neighbors: Global and Gender Studies, Priest College, Campus Kitchens and no items
+Target character moving from the Reiff College to the Memorial Hall
+Memorial Hall has 2 neighbors: Sykes Resident Hall, Piskor Hall and no items
+Target character moving from the Memorial Hall to the Sullivan Student Center
+Sullivan Student Center has 4 neighbors: Dana Dining Center, Kinsley Heating Plant, Rebert Hall, Fox Hall and one item: Printer
+Target character moving from the Sullivan Student Center to the Rebert Hall
+Rebert Hall has 4 neighbors: Whitman Hall, Kinsley Heating Plant, Sullivan Student Center, Lee Hall and no items
+Target character moving from the Rebert Hall to the Campus Kitchens
+Campus Kitchens has 3 neighbors: Priest College, Reiff College, Leckonby Stadium and no items
+Target character moving from the Campus Kitchens to the Brewer Bookstore
+Brewer Bookstore has one neighbor: Leckonby Stadium and one item: Sweatshirt
+Target character moving from the Brewer Bookstore to the Piskor Hall
+Piskor Hall has 2 neighbors: Memorial Hall, Payson Hall and no items
+Target character moving from the Piskor Hall to the Appleton Arena
+Appleton Arena has 2 neighbors: North Country Field, Sammis Tennis Courts and one item: Hockey Stick
+Target character moving from the Appleton Arena to the North Country Field
+North Country Field has 4 neighbors: Appleton Arena, Leckonby Stadium, Sammis Tennis Courts, Stafford Fitness Center and no items
+Target character moving from the North Country Field to the Leckonby Stadium
+Leckonby Stadium has 5 neighbors: Campus Kitchens, Brewer Bookstore, North Country Field, Stafford Fitness Center, Augsburg Physical Education Center and 2 items: Javelin, Football
+Target character moving from the Leckonby Stadium to the Payson Hall
+Payson Hall has 2 neighbors: Piskor Hall, Johnson Hall of Science and no items
+Target character moving from the Payson Hall to the Fox Hall
+Fox Hall has 2 neighbors: Sullivan Student Center, Brown Hall and no items
+Target character moving from the Fox Hall to the Lee Hall
+Lee Hall has 4 neighbors: B Lot, Rebert Hall, Eben Holden Dining Center, Steiner Senior Townhouses and no items
+Target character moving from the Lee Hall to the Softball Fields
+Softball Fields has 2 neighbors: Sammis Tennis Courts, Fay Baseball Field and no items
+Target character moving from the Softball Fields to the Sammis Tennis Courts
+Sammis Tennis Courts has 5 neighbors: Appleton Arena, North Country Field, Softball Fields, Stafford Fitness Center, Newell Field House and one item: Tennis Racket
+Target character moving from the Sammis Tennis Courts to the Stafford Fitness Center
+Stafford Fitness Center has 4 neighbors: North Country Field, Leckonby Stadium, Sammis Tennis Courts, Newell Field House and one item: Dumbell
+Target character moving from the Stafford Fitness Center to the Augsburg Physical Education Center
+Augsburg Physical Education Center has 3 neighbors: Leckonby Stadium, Newell Field House, Leithead Field House and no items
+Target character moving from the Augsburg Physical Education Center to the Johnson Hall of Science
+Johnson Hall of Science has 2 neighbors: Payson Hall, Bewkes Hall and 2 items: Flower Pot, Beaker
+Target character moving from the Johnson Hall of Science to the Bewkes Hall
+Bewkes Hall has 2 neighbors: Johnson Hall of Science, Valentine Hall and one item: Textbook
+Target character moving from the Bewkes Hall to the Brown Hall
+Brown Hall has 4 neighbors: Fox Hall, Java, Valentine Hall, Intramural Fields and one item: Geode
+Target character moving from the Brown Hall to the Java
+Java has 2 neighbors: Brown Hall, Eben Holden Dining Center and no items
+Target character moving from the Java to the Eben Holden Dining Center
+Eben Holden Dining Center has 3 neighbors: Lee Hall, Java, Steiner Senior Townhouses and no items
+Target character moving from the Eben Holden Dining Center to the Steiner Senior Townhouses
+Steiner Senior Townhouses has 4 neighbors: B Lot, Lee Hall, Eben Holden Dining Center, C Lot and no items
+Target character moving from the Steiner Senior Townhouses to the Fay Baseball Field
+Fay Baseball Field has 2 neighbors: Softball Fields, McAllaster Soccer Stadium and no items
+Target character moving from the Fay Baseball Field to the Newell Field House
+Newell Field House has 6 neighbors: Sammis Tennis Courts, Stafford Fitness Center, Augsburg Physical Education Center, Saddlemire Ski Suite, McAllaster Soccer Stadium, Practice Football Fields and no items
+Target character moving from the Newell Field House to the Saddlemire Ski Suite
+Saddlemire Ski Suite has 3 neighbors: Newell Field House, Leithead Field House, Practice Football Fields and no items
+Target character moving from the Saddlemire Ski Suite to the Leithead Field House
+Leithead Field House has 4 neighbors: Augsburg Physical Education Center, Saddlemire Ski Suite, Robie Squash Courts, Practice Football Fields and no items
+Target character moving from the Leithead Field House to the Robie Squash Courts
+Robie Squash Courts has 2 neighbors: Leithead Field House, J Lot and 2 items: Ski Pole, Squash Racket
+Target character moving from the Robie Squash Courts to the Valentine Hall
+Valentine Hall has 3 neighbors: Bewkes Hall, Brown Hall, Intramural Fields and no items
+Target character moving from the Valentine Hall to the McAllaster Soccer Stadium
+McAllaster Soccer Stadium has 5 neighbors: Fay Baseball Field, Newell Field House, Practice Football Fields, Practice Soccer Fields, Practice Fields and one item: Soccer Ball
+Target character moving from the McAllaster Soccer Stadium to the Practice Football Fields
+Practice Football Fields has 5 neighbors: Newell Field House, Saddlemire Ski Suite, Leithead Field House, McAllaster Soccer Stadium, Practice Fields and no items
+Target character moving from the Practice Football Fields to the J Lot
+J Lot has 2 neighbors: Robie Squash Courts, Intramural Fields and one item: Car
+Target character moving from the J Lot to the Intramural Fields
+Intramural Fields has 4 neighbors: Brown Hall, Valentine Hall, J Lot, C Lot and no items
+Target character moving from the Intramural Fields to the C Lot
+C Lot has 2 neighbors: Steiner Senior Townhouses, Intramural Fields and no items
+Target character moving from the C Lot to the Practice Soccer Fields
+Practice Soccer Fields has 2 neighbors: McAllaster Soccer Stadium, Practice Fields and no items
+Target character moving from the Practice Soccer Fields to the Practice Fields
+Practice Fields has 3 neighbors: McAllaster Soccer Stadium, Practice Football Fields, Practice Soccer Fields and no items
+Target character moving from the Practice Fields to the Abbott-Young Memorial Temple

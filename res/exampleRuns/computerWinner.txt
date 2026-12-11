@@ -1,0 +1,20 @@
+Create one or more character(s).
+Type 'add' to start creating a character.
+Type 'display' to view any space in the world.
+When you are finished, type 'start' to begin the game!
+add
+Choose a character type (cpu of player):
+cpu
+Choose a name for the character:
+comp1
+How many items can the character hold?
+2
+What space will the character start in?
+billiard room
+COMPUTER character, comp1, added to the game!
+Type 'add' to add another character
+start
+comp1 grabbed Billiard Cue from Billiard Room
+comp1 attacked the target character with Billiard Cue
+Game is over!
+comp1 won the game!

@@ -1,0 +1,209 @@
+Create one or more character(s).
+Type 'add' to start creating a character.
+Type 'display' to view any space in the world.
+When you are finished, type 'start' to begin the game!
+add
+Choose a character type (cpu of player):
+player
+Choose a name for the character:
+player1
+How many items can the character hold?
+2
+What space will the character start in?
+billiard room
+PLAYER character, player1, added to the game!
+Type 'add' to add another character
+start
+player1, it is your turn!
+You are currently in: Billiard Room:
+has 2 neighbors: Dining Hall, Trophy Room  <- Target Pet hides the armory
+has 1 item: Billiard Cue
+has 1 protagonist character: player1
+The target character is in: Armory
+look
+From Billiard Room there are 2 neighbors.
+Dining Hall:
+has 7 neighbors: Billiard Room, Drawing Room, Kitchen, Parlor, Tennessee Room, Trophy Room, Wine Cellar <- Target Pet hides the armory
+has no items
+has no protagonist characters
+Trophy Room:
+has 4 neighbors: Billiard Room, Dining Hall, Library, Tennessee Room
+has 2 items: Duck Decoy, Monkey Hand
+has no protagonist characters
+
+player1, it is your turn!
+You are currently in: Billiard Room:
+has 3 neighbors: Armory, Dining Hall, Trophy Room
+has 1 item: Billiard Cue
+has 1 protagonist character: player1
+Target character, Doctor Lucky, is in the space!
+Target pet, Fortune the cat, is in the space!
+The target character is in: Billiard Room
+pet
+Which space should the pet be moved to?
+green house
+Target pet moved to green house!
+player1, it is your turn!
+You are currently in: Billiard Room:
+has 3 neighbors: Armory, Dining Hall, Trophy Room
+has 1 item: Billiard Cue
+has 1 protagonist character: player1
+The target character is in: Carriage House
+look
+From Billiard Room there are 3 neighbors.
+Armory:
+has 3 neighbors: Billiard Room, Dining Hall, Drawing Room
+has 1 item: Revolver
+has no protagonist characters
+Dining Hall:
+has 8 neighbors: Armory, Billiard Room, Drawing Room, Kitchen, Parlor, Tennessee Room, Trophy Room, Wine Cellar
+has no items
+has no protagonist characters
+Trophy Room:
+has 4 neighbors: Billiard Room, Dining Hall, Library, Tennessee Room
+has 2 items: Duck Decoy, Monkey Hand
+has no protagonist characters
+
+player1, it is your turn!
+You are currently in: Billiard Room:
+has 3 neighbors: Armory, Dining Hall, Trophy Room  <- Extra Credit: Pet has moved on it's own out of the armory
+has 1 item: Billiard Cue
+has 1 protagonist character: player1
+The target character is in: Dining Hall
+look
+From Billiard Room there are 3 neighbors.
+Armory:
+has 3 neighbors: Billiard Room, Dining Hall, Drawing Room
+has 1 item: Revolver
+has no protagonist characters
+Dining Hall:
+has 8 neighbors: Armory, Billiard Room, Drawing Room, Kitchen, Parlor, Tennessee Room, Trophy Room, Wine Cellar
+has no items
+has no protagonist characters
+Target character, Doctor Lucky, is in the space!
+Trophy Room:
+has 4 neighbors: Billiard Room, Dining Hall, Library, Tennessee Room
+has 2 items: Duck Decoy, Monkey Hand
+has no protagonist characters
+
+player1, it is your turn!
+You are currently in: Billiard Room:
+has 3 neighbors: Armory, Dining Hall, Trophy Room
+has 1 item: Billiard Cue
+has 1 protagonist character: player1
+The target character is in: Drawing Room
+look
+From Billiard Room there are 3 neighbors.
+Armory:
+has 3 neighbors: Billiard Room, Dining Hall, Drawing Room
+has 1 item: Revolver
+has no protagonist characters
+Dining Hall:
+has 8 neighbors: Armory, Billiard Room, Drawing Room, Kitchen, Parlor, Tennessee Room, Trophy Room, Wine Cellar
+has no items
+has no protagonist characters
+Trophy Room:
+has 4 neighbors: Billiard Room, Dining Hall, Library, Tennessee Room
+has 2 items: Duck Decoy, Monkey Hand
+has no protagonist characters
+
+player1, it is your turn!
+You are currently in: Billiard Room:
+has 3 neighbors: Armory, Dining Hall, Trophy Room
+has 1 item: Billiard Cue
+has 1 protagonist character: player1
+The target character is in: Foyer
+look
+From Billiard Room there are 3 neighbors.
+Armory:
+has 2 neighbors: Billiard Room, Dining Hall
+has 1 item: Revolver
+has no protagonist characters
+Dining Hall:
+has 7 neighbors: Armory, Billiard Room, Kitchen, Parlor, Tennessee Room, Trophy Room, Wine Cellar
+has no items
+has no protagonist characters
+Trophy Room:
+has 4 neighbors: Billiard Room, Dining Hall, Library, Tennessee Room
+has 2 items: Duck Decoy, Monkey Hand
+has no protagonist characters
+
+player1, it is your turn!
+You are currently in: Billiard Room:
+has 2 neighbors: Dining Hall, Trophy Room
+has 1 item: Billiard Cue
+has 1 protagonist character: player1
+The target character is in: Green House
+look
+From Billiard Room there are 2 neighbors.
+Dining Hall:
+has 7 neighbors: Billiard Room, Drawing Room, Kitchen, Parlor, Tennessee Room, Trophy Room, Wine Cellar
+has no items
+has no protagonist characters
+Trophy Room:
+has 4 neighbors: Billiard Room, Dining Hall, Library, Tennessee Room
+has 2 items: Duck Decoy, Monkey Hand
+has no protagonist characters
+
+player1, it is your turn!
+You are currently in: Billiard Room:
+has 3 neighbors: Armory, Dining Hall, Trophy Room
+has 1 item: Billiard Cue
+has 1 protagonist character: player1
+Target pet, Fortune the cat, is in the space!
+The target character is in: Hedge Maze
+look
+From Billiard Room there are 3 neighbors.
+Armory:
+has 2 neighbors: Dining Hall, Drawing Room
+has 1 item: Revolver
+has no protagonist characters
+Dining Hall:
+has 7 neighbors: Armory, Drawing Room, Kitchen, Parlor, Tennessee Room, Trophy Room, Wine Cellar
+has no items
+has no protagonist characters
+Trophy Room:
+has 3 neighbors: Dining Hall, Library, Tennessee Room
+has 2 items: Duck Decoy, Monkey Hand
+has no protagonist characters
+
+player1, it is your turn!
+You are currently in: Billiard Room:
+has 2 neighbors: Armory, Trophy Room
+has 1 item: Billiard Cue
+has 1 protagonist character: player1
+The target character is in: Kitchen
+look
+From Billiard Room there are 2 neighbors.
+Armory:
+has 2 neighbors: Billiard Room, Drawing Room
+has 1 item: Revolver
+has no protagonist characters
+Trophy Room:
+has 3 neighbors: Billiard Room, Library, Tennessee Room
+has 2 items: Duck Decoy, Monkey Hand
+has no protagonist characters
+
+player1, it is your turn!
+You are currently in: Billiard Room:
+has 3 neighbors: Armory, Dining Hall, Trophy Room
+has 1 item: Billiard Cue
+has 1 protagonist character: player1
+The target character is in: Lancaster Room
+look
+From Billiard Room there are 3 neighbors.
+Armory:
+has 3 neighbors: Billiard Room, Dining Hall, Drawing Room
+has 1 item: Revolver
+has no protagonist characters
+Dining Hall:
+has 7 neighbors: Armory, Billiard Room, Drawing Room, Parlor, Tennessee Room, Trophy Room, Wine Cellar
+has no items
+has no protagonist characters
+Trophy Room:
+has 4 neighbors: Billiard Room, Dining Hall, Library, Tennessee Room
+has 2 items: Duck Decoy, Monkey Hand
+has no protagonist characters
+
+Game is over!
+Nobody won!

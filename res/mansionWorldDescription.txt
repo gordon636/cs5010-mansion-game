@@ -1,0 +1,126 @@
+Armory:
+has 3 neighbors: Billiard Room, Dining Hall, Drawing Room
+has 1 item: Revolver
+has no protagonist characters
+Target character, Doctor Lucky, is in the space!
+Target character moving from the Armory to the Billiard Room
+Billiard Room:
+has 3 neighbors: Armory, Dining Hall, Trophy Room
+has 1 item: Billiard Cue
+has no protagonist characters
+Target character, Doctor Lucky, is in the space!
+Target character moving from the Billiard Room to the Carriage House
+Carriage House:
+has 1 neighbor: Winter Garden
+has 2 items: Chain Saw, Big Red Hammer
+has no protagonist characters
+Target character, Doctor Lucky, is in the space!
+Target character moving from the Carriage House to the Dining Hall
+Dining Hall:
+has 8 neighbors: Armory, Billiard Room, Drawing Room, Kitchen, Parlor, Tennessee Room, Trophy Room, Wine Cellar
+has no items
+has no protagonist characters
+Target character, Doctor Lucky, is in the space!
+Target character moving from the Dining Hall to the Drawing Room
+Drawing Room:
+has 4 neighbors: Armory, Dining Hall, Foyer, Wine Cellar
+has 1 item: Letter Opener
+has no protagonist characters
+Target character, Doctor Lucky, is in the space!
+Target character moving from the Drawing Room to the Foyer
+Foyer:
+has 2 neighbors: Drawing Room, Piazza
+has no items
+has no protagonist characters
+Target character, Doctor Lucky, is in the space!
+Target character moving from the Foyer to the Green House
+Green House:
+has 1 neighbor: Hedge Maze
+has 2 items: Trowel, Pinking Shears
+has no protagonist characters
+Target character, Doctor Lucky, is in the space!
+Target character moving from the Green House to the Hedge Maze
+Hedge Maze:
+has 2 neighbors: Green House, Piazza
+has 1 item: Loud Noise
+has no protagonist characters
+Target character, Doctor Lucky, is in the space!
+Target character moving from the Hedge Maze to the Kitchen
+Kitchen:
+has 3 neighbors: Dining Hall, Parlor, Wine Cellar
+has 2 items: Crepe Pan, Sharp Knife
+has no protagonist characters
+Target character, Doctor Lucky, is in the space!
+Target character moving from the Kitchen to the Lancaster Room
+Lancaster Room:
+has 2 neighbors: Lilac Room, Servants' Quarters
+has 1 item: Silken Cord
+has no protagonist characters
+Target character, Doctor Lucky, is in the space!
+Target character moving from the Lancaster Room to the Library
+Library:
+has 3 neighbors: Master Suite, Nursery, Trophy Room
+has no items
+has no protagonist characters
+Target character, Doctor Lucky, is in the space!
+Target character moving from the Library to the Lilac Room
+Lilac Room:
+has 4 neighbors: Lancaster Room, Master Suite, Servants' Quarters, Tennessee Room
+has 1 item: Tight Hat
+has no protagonist characters
+Target character, Doctor Lucky, is in the space!
+Target character moving from the Lilac Room to the Master Suite
+Master Suite:
+has 4 neighbors: Library, Lilac Room, Nursery, Tennessee Room
+has 1 item: Shoe Horn
+has no protagonist characters
+Target character, Doctor Lucky, is in the space!
+Target character moving from the Master Suite to the Nursery
+Nursery:
+has 2 neighbors: Library, Master Suite
+has 1 item: Bad Cream
+has no protagonist characters
+Target character, Doctor Lucky, is in the space!
+Target character moving from the Nursery to the Parlor
+Parlor:
+has 4 neighbors: Dining Hall, Kitchen, Servants' Quarters, Tennessee Room
+has no items
+has no protagonist characters
+Target character, Doctor Lucky, is in the space!
+Target character moving from the Parlor to the Piazza
+Piazza:
+has 3 neighbors: Foyer, Hedge Maze, Winter Garden
+has 1 item: Civil War Cannon
+has no protagonist characters
+Target character, Doctor Lucky, is in the space!
+Target character moving from the Piazza to the Servants' Quarters
+Servants' Quarters:
+has 3 neighbors: Lancaster Room, Lilac Room, Parlor
+has 1 item: Broom Stick
+has no protagonist characters
+Target character, Doctor Lucky, is in the space!
+Target character moving from the Servants' Quarters to the Tennessee Room
+Tennessee Room:
+has 5 neighbors: Dining Hall, Lilac Room, Master Suite, Parlor, Trophy Room
+has no items
+has no protagonist characters
+Target character, Doctor Lucky, is in the space!
+Target character moving from the Tennessee Room to the Trophy Room
+Trophy Room:
+has 4 neighbors: Billiard Room, Dining Hall, Library, Tennessee Room
+has 2 items: Duck Decoy, Monkey Hand
+has no protagonist characters
+Target character, Doctor Lucky, is in the space!
+Target character moving from the Trophy Room to the Wine Cellar
+Wine Cellar:
+has 3 neighbors: Dining Hall, Drawing Room, Kitchen
+has 2 items: Rat Poison, Piece of Rope
+has no protagonist characters
+Target character, Doctor Lucky, is in the space!
+Target character moving from the Wine Cellar to the Winter Garden
+Winter Garden:
+has 2 neighbors: Carriage House, Piazza
+has no items
+has no protagonist characters
+Target character, Doctor Lucky, is in the space!
+Target character moving from the Winter Garden to the Armory
